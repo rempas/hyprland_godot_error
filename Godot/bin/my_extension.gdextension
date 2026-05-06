@@ -1,0 +1,11 @@
+[configuration]
+entry_symbol = "my_extension_init"
+compatibility_minimum = "4.6.2"
+
+[libraries]
+windows.debug.x86_64 = "res://bin/debug/my_extension.dll"
+windows.release.x86_64 = "res://bin/release/my_extension.dll"
+linux.debug.x86_64 = "res://bin/debug/my_extension.so"
+linux.release.x86_64 = "res://bin/release/my_extension.so"
+macos.debug.x86_64 = "res://bin/debug/my_extension.dylib"
+macos.release.x86_64 = "res://bin/release/my_extension.dylib"
