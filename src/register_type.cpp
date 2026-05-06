@@ -1,6 +1,7 @@
 #include <godot_cpp/godot.hpp>
 #include <godot_cpp/core/class_db.hpp>
-#include "my_node.h"
+
+import myNode
 
 using namespace godot;
 

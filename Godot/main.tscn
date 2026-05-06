@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cqow47bch5ocs"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Main" type="Node3D" unique_id=402640462]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1148045975]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=782325935]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0.3830223, -0.2531396, 0.88837737, -0.3213938, 0.8651129, 0.3850789, 0, 5.9, 2.9)
+shadow_enabled = true
+
+[node name="Wall1" type="CSGBox3D" parent="." unique_id=1553710204]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -0.315, 0, 1, -1.3769086e-08, 0, 1.6, 4.9)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Wall4" type="CSGBox3D" parent="." unique_id=1325384227]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -0.315, 0, 1, -1.3769086e-08, 0, 1.6, -5.0000005)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Wall2" type="CSGBox3D" parent="." unique_id=794491707]
+transform = Transform3D(-4.3711392e-08, -0.56000006, -1.3769088e-08, 0, 2.4478378e-08, -0.31500003, -1.0000001, 2.4478378e-08, 6.01866e-16, -5, 1.6, 0)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Wall3" type="CSGBox3D" parent="." unique_id=2082612301]
+transform = Transform3D(-4.3711392e-08, -0.56000006, -1.3769088e-08, 0, 2.4478378e-08, -0.31500003, -1.0000001, 2.4478378e-08, 6.01866e-16, 5.0000005, 1.6, 0)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Wall5" type="CSGBox3D" parent="." unique_id=1097745969]
+transform = Transform3D(-2.2030541e-08, -0.56000006, -1.3769088e-08, 0, 2.4478378e-08, -0.31500003, -0.50400007, 2.4478378e-08, 6.01866e-16, 2.4000003, 1.6, -2.5)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Wall7" type="CSGBox3D" parent="." unique_id=1342591505]
+transform = Transform3D(0.504, -5.9604645e-08, 6.661338e-16, 7.8268204e-23, 2.4478378e-08, -0.315, -4.4703484e-08, -0.5599999, -1.3769086e-08, 1.5040004, 0.57625, -2.5)
+use_collision = true
+size = Vector3(8, 0.13, 3.5)
+
+[node name="Wall6" type="CSGBox3D" parent="." unique_id=2026528562]
+transform = Transform3D(-0.50399995, 5.9604645e-08, 3.5527137e-15, 7.517703e-16, 2.4478377e-08, -0.31499997, 3.7252903e-08, 0.5599999, 1.3769084e-08, -3.3063993, 1.6, 0.3)
+use_collision = true
+size = Vector3(6.8, 0.13, 10)
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="Wall6" unique_id=983852265]
+transform = Transform3D(2.8599977, -7.6738615e-13, -1.4568967e-19, 2.842171e-14, 1.2999468, 0, -5.0821977e-21, -3.4034997e-12, 4.964544, -2.1825309, -1.0322112, 0.9523816)
+operation = 2
+radius = 0.4
+height = 1.9875001
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=2011164942]
+transform = Transform3D(-1.441439, 7.748328e-08, 2.8265509e-15, 2.1500635e-15, 3.182166e-08, -0.250614, 1.0654326e-07, 0.7279703, 1.0954681e-08, -0.006403208, 0.099999905, -0.3278945)
+use_collision = true
+radius = 0.4
+height = 1.575
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=2136499718]
+transform = Transform3D(1.7, 0, 0, 0, 1, 0, 0, 0, 1.6, 0, 0, 0)
+use_collision = true
+size = Vector3(10, 0.13, 10)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1275815584]
+transform = Transform3D(-0.64278764, 0, -0.7660444, 0, 1, 0, 0.76604456, 0, -0.64278764, -2.7000008, 1.2000015, -2.5)
+fov = 90.7
